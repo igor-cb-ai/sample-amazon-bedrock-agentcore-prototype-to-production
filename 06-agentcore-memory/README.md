@@ -1,6 +1,6 @@
 # Amazon Bedrock AgentCore Memory
 
-## What is Agentcore Memory
+## What is Agentcore Memory 
 Memory is a critical component of intelligence. While Large Language Models (LLMs) have impressive capabilities, they lack persistent memory across conversations. Amazon Bedrock AgentCore Memory addresses this limitation by providing a managed service that enables AI agents to maintain context over time, remember important facts, and deliver consistent, personalized experiences.
 
 ## Key Capabilities
